@@ -1,1 +1,1 @@
-[API Doc](https://google.com)
+[API 문서](https://google.com)
