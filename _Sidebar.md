@@ -1,8 +1,8 @@
--  [🏠 Home](https://github.com/codestates/Yourturn/wiki)
-- [👬🏻 Team Members](...)
-- [🤝 Team Rule](...)
-- [✅ Requirements](...)
-- [📦 Prototype](...)
-- [💾 DB Schema](...)
-- [📝 API Documentation](...)
-- [👨🏻‍💻 Tech Stack](...)
+[🏠 Home](https://github.com/codestates/BaedalDutch/wiki)<br>
+[👬🏻 Team Members](...)<br>
+[🤝 Team Rule](...)<br>
+[✅ Requirements](...)<br>
+[📦 Prototype](...)<br>
+[💾 DB Schema](...)<br>
+[📝 API Documentation](...)<br>
+[👨🏻‍💻 Tech Stack](...)<br>
