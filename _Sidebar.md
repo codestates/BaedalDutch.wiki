@@ -12,4 +12,4 @@
 <br>
 [📝 API Documentation](https://github.com/codestates/BaedalDutch/wiki/API-Documentation)<br>
 <br>
-[👨🏻‍💻 Tech Stack](...)<br>
+[👨🏻‍💻 Tech Stack](https://github.com/codestates/BaedalDutch/wiki/Tech-Stack)<br>
