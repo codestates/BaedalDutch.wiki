@@ -10,6 +10,6 @@
 <br>
 [💾 DB Schema](https://github.com/codestates/BaedalDutch/wiki/DB-Schema)<br>
 <br>
-[📝 API Documentation](...)<br>
+[📝 API Documentation](https://github.com/codestates/BaedalDutch/wiki/API-Documentation)<br>
 <br>
 [👨🏻‍💻 Tech Stack](...)<br>
