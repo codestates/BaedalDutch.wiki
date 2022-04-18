@@ -2,7 +2,7 @@
 <br>
 [👬🏻 Team Members](https://github.com/codestates/BaedalDutch/wiki/Team-Members)<br>
 <br>
-[🤝 Team Rule](https://github.com/codestates/BaedalDutch/wiki/%08Team-Rule)<br>
+[🤝 Team Rule](https://github.com/codestates/BaedalDutch/wiki/Team-Rule)<br>
 <br>
 [✅ Requirements](https://github.com/codestates/BaedalDutch/wiki/Requirements)<br>
 <br>
