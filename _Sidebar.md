@@ -4,7 +4,7 @@
 <br>
 [🤝 Team Rule](https://github.com/codestates/BaedalDutch/wiki/%08Team-Rule)<br>
 <br>
-[✅ Requirements](...)<br>
+[✅ Requirements](https://github.com/codestates/BaedalDutch/wiki/Requirements)<br>
 <br>
 [📦 Prototype](...)<br>
 <br>
