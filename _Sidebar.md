@@ -1,6 +1,6 @@
 [🏠 Home](https://github.com/codestates/BaedalDutch/wiki)<br>
 <br>
-[👬🏻 Team Members](...)<br>
+[👬🏻 Team Members](https://github.com/codestates/BaedalDutch/wiki/Team-Members)<br>
 <br>
 [🤝 Team Rule](...)<br>
 <br>
