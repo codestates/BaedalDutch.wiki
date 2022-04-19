@@ -16,7 +16,7 @@
 
  - Stack: `NodeJs`
 
- - Github: [깃헙아이디](주소)
+ - Github: [jungukuk](https://github.com/jungukuk)
 
 ### 엄태영
  - Role: `Team-member`
