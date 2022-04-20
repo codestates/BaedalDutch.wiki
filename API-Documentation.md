@@ -1,1 +1,1 @@
-[API 문서 (gitbook)](https://google.com)
+[API 문서 (gitbook)](https://xodud3008.gitbook.io/baedaldutch/ducthking/parties)
