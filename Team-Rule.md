@@ -91,25 +91,6 @@
 - node (v16.13.0)
 - npm (v8.3.0)
 
-# Code Style
-Prettier
-```js
-{
-    "printWidth": 100,
-    "tabWidth": 2,
-    "useTabs": false,
-    "semi": true,
-    "singleQuote": false,
-    "quoteProps": "as-needed",
-    "jsxSingleQuote": false,
-    "trailingComma": "es5",
-    "bracketSpacing": true,
-    "bracketSameLine": false,
-    "arrowParens": "always"
-  }
-```
-
-
 # File Structure
 ### Bad
 ```
@@ -132,3 +113,120 @@ Prettier
 |   ├── index.js
 |   └── user.js
 ```
+
+<details>
+<summary>Client 초기 세팅</summary>
+
+1. `npx create-react-app client --use-npm`
+<br><br>
+2. `npm install --save-dev eslint`
+<br><br>
+3. `npx eslint --init`
+- How would you like to use ESLint? · problems
+- What type of modules does your project use? · esm
+- Which framework does your project use? · react
+- Does your project use TypeScript? · No
+- Where does your code run? · browser
+- What format do you want your config file to be in? · JSON
+- Would you like to install them now with npm? · Yes
+4. `npm install --save-dev eslint-config-standard`
+<br><br>
+5. 
+```bash
+npm install --save-dev --save-exact prettier
+
+npm install --save-dev eslint-config-prettier
+
+npm install --save-dev eslint-plugin-prettier
+```
+```bash
+// .eslintrc.json
+{
+  "extends": ["plugin:prettier/recommended"]
+}
+```
+```bash
+// .prettierrc
+{
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": true,
+  "singleQuote": false,
+  "quoteProps": "as-needed",
+  "jsxSingleQuote": false,
+  "trailingComma": "es5",
+  "bracketSpacing": true,
+  "bracketSameLine": false,
+  "arrowParens": "always"
+}
+```
+6. `npm install react-router-dom axios styled-components styled-normalize redux react-redux`
+<br><br>
+7. Update gitignore
+
+
+</div>
+</details>
+
+<details>
+<summary>Server 초기 세팅</summary>
+
+1. `npm init`
+<br><br>
+2. `npm install --save-dev eslint`
+<br><br>
+3. `npx eslint --init`
+- How would you like to use ESLint? · problems
+- What type of modules does your project use? · esm
+- Which framework does your project use? · react
+- Does your project use TypeScript? · No
+- Where does your code run? · browser
+- What format do you want your config file to be in? · JSON
+- Would you like to install them now with npm? · Yes
+4. `npm install --save-dev eslint-config-standard`
+<br><br>
+5. 
+```bash
+npm install --save-dev --save-exact prettier
+
+npm install --save-dev eslint-config-prettier
+
+npm install --save-dev eslint-plugin-prettier
+```
+```bash
+// .eslintrc.json
+{
+  "extends": ["plugin:prettier/recommended"]
+}
+```
+```bash
+// .prettierrc
+{
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": true,
+  "singleQuote": false,
+  "quoteProps": "as-needed",
+  "jsxSingleQuote": false,
+  "trailingComma": "es5",
+  "bracketSpacing": true,
+  "bracketSameLine": false,
+  "arrowParens": "always"
+}
+```
+6. `npm install --save-dev nodemon`
+7. `npm install express cors cookie-parser helmet morgan multer axios bcrypt dotenv jsonwebtoken mysql2 sequelize`
+8. `npm install --save-dev sequelize-cli`
+9. Add env.example
+10. Add config for env
+11. 
+```bash
+sequelize init
+// 오류가 뜨면 npm install -g sequelize-cli 설치하고 다시 재시도!
+```
+
+
+</div>
+</details>
