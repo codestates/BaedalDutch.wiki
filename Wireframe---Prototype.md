@@ -2,6 +2,10 @@
 [BaedalDutch WireFrame](https://www.figma.com/file/GJfuQ7duymSuAizlRjIe8W/Untitled?node-id=0%3A1)
 
 ## Wireframe Overview
+
+<details>
+<summary>토글을 클릭해보세요 😆</summary>
+
 ### 랜딩 페이지
 ![스크린샷 2022-04-22 23 52 19](https://user-images.githubusercontent.com/92617810/164739992-7b252544-2698-4f62-bb1e-2c67c83c9d6c.png)
 <br>
@@ -57,4 +61,5 @@
 ### 설정 페이지
 ![스크린샷 2022-04-22 23 54 53](https://user-images.githubusercontent.com/92617810/164740060-6bc1a8ba-9527-4457-8914-d00a1ac684d9.png)
 
-
+</div>
+</details>
