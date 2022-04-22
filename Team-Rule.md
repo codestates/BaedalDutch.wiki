@@ -95,14 +95,18 @@
 Prettier
 ```js
 {
-  "tabWidth": 2,
-  "endOfLine": "lf",
-  "arrowParens": "avoid",
-  "singleQuote": true,
-  "semi": true,
-  "trailingComma": "all",
-  "printWidth": 80
-}
+    "printWidth": 100,
+    "tabWidth": 2,
+    "useTabs": false,
+    "semi": true,
+    "singleQuote": false,
+    "quoteProps": "as-needed",
+    "jsxSingleQuote": false,
+    "trailingComma": "es5",
+    "bracketSpacing": true,
+    "bracketSameLine": false,
+    "arrowParens": "always"
+  }
 ```
 
 
