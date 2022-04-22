@@ -1,7 +1,7 @@
-## Flow Preview
+## Wireframe Preview
 [BaedalDutch WireFrame](https://www.figma.com/file/GJfuQ7duymSuAizlRjIe8W/Untitled?node-id=0%3A1)
 
-## Overview
+## Wireframe Overview
 ### 랜딩 페이지
 ![스크린샷 2022-04-22 23 52 19](https://user-images.githubusercontent.com/92617810/164739992-7b252544-2698-4f62-bb1e-2c67c83c9d6c.png)
 <br>
