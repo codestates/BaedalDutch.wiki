@@ -10,7 +10,7 @@
 <br>
 [💾 DB Schema](https://github.com/codestates/BaedalDutch/wiki/DB-Schema)<br>
 <br>
-[📝 API Documentation](https://github.com/codestates/BaedalDutch/wiki/API-Documentation)<br>
+[📝 API Documentation](https://xodud3008.gitbook.io/baedaldutch/ducthking/users)<br>
 <br>
 [👨🏻‍💻 Tech Stack](https://github.com/codestates/BaedalDutch/wiki/Tech-Stack)<br>
 <br>
