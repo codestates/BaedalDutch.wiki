@@ -6,7 +6,7 @@
 <br>
 [✅ Requirements](https://github.com/codestates/BaedalDutch/wiki/Requirements)<br>
 <br>
-[📦 Prototype](https://github.com/codestates/BaedalDutch/wiki/Prototype)<br>
+[📦 Prototype](https://github.com/codestates/BaedalDutch/wiki/Wireframe---Prototype)<br>
 <br>
 [💾 DB Schema](https://github.com/codestates/BaedalDutch/wiki/DB-Schema)<br>
 <br>
