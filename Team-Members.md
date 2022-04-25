@@ -1,6 +1,6 @@
 # 👏🏻 Team Member
 
-### 이성혁
+### 👨🏻‍💻 이성혁
  - Role: `Team-member`
 
  - Position: `Front-end`
@@ -9,7 +9,7 @@
 
  - Github: [bladezerocd](https://github.com/bladezerocd)
 
-### 김정욱
+### 👨🏻‍💻 김정욱
  - Role: `Team-member`
 
  - Position: `Back-end`
@@ -18,7 +18,7 @@
 
  - Github: [jungukuk](https://github.com/jungukuk)
 
-### 엄태영
+### 👨🏻‍💻 엄태영
  - Role: `Team-member`
 
  - Position: `Back-end`
@@ -27,7 +27,7 @@
 
  - Github: [xodud3008](https://github.com/xodud3008)
 
-### 이승호
+### 👨🏻‍💻 이승호
  - Role: `Team-leader`
 
  - Position: `Back-end`
