@@ -15,9 +15,11 @@
 <img src="https://img.shields.io/badge/jwt-000000?style=for-the-badge&logo=jwt&logoColor=white">
 <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=Socket.io&logoColor=white">
 <img src="https://img.shields.io/badge/Kakao map-FFCD00?style=for-the-badge&logo= Kakao&logoColor=white">
+<img src="https://img.shields.io/badge/bcrypt-000000?style=for-the-badge&logo=jwt&logoColor=white">
 
 ## Deploy
 <img src="https://img.shields.io/badge/ELB-FF9E0F?style=for-the-badge&logo=Amazon AWS&logoColor=white">
 <img src="https://img.shields.io/badge/CloudFront-DB3552?style=for-the-badge&logo=Amazon AWS&logoColor=white">
 <img src="https://img.shields.io/badge/Route53-008DE4?style=for-the-badge&logo=Amazon AWS&logoColor=white">
 <img src="https://img.shields.io/badge/Pipeline-00B265?style=for-the-badge&logo=Amazon AWS&logoColor=white">
+<img src="https://img.shields.io/badge/ACM-777777?style=for-the-badge&logo=Amazon AWS&logoColor=white">
