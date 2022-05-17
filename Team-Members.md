@@ -32,7 +32,7 @@
 
  - Position: `Back-end`
 
- - Stack: `NodeJs`
+ - Stack: `NodeJs` `express` `MYSQL` `Sequelize` `jwt` `socket io` `S3`
 
  - Github: [leo-labbb](https://github.com/leo-labbb)
 
