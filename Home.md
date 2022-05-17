@@ -2,7 +2,8 @@
 
 ![Logo low pixel](https://user-images.githubusercontent.com/92617810/168429436-d3c1bee3-77b0-452d-9f32-61804a7d64f5.png)
 
-### 🔗  [BaedalDutch](https://baedaldutch.tk/)
+### 🔗  [BaedalDutch 배포 링크](https://baedaldutch.tk/)
+### 🔗  [BaedalDutch 노션 문서](https://www.notion.so/6-DutchKing-BaedalDutch-75840231ecb14fa7a60e13f9aaf93ffc)
 <br>
 
 
